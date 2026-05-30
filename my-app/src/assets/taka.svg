@@ -1,0 +1,86 @@
+<svg width="100%" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" style="">
+  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Bangladeshi Taka 3D icon transparent</title>
+
+  <defs>
+    <linearGradient id="frontFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE87A"/>
+      <stop offset="45%" stop-color="#F0C430"/>
+      <stop offset="100%" stop-color="#A87800"/>
+    </linearGradient>
+    <linearGradient id="sideFace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7a5500"/>
+      <stop offset="100%" stop-color="#4a3200"/>
+    </linearGradient>
+    <linearGradient id="bottomFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8960A"/>
+      <stop offset="100%" stop-color="#6B4D00"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edgeShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE87A" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#C8960A" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="dropShadow">
+      <feDropShadow dx="6" dy="10" stdDeviation="14" flood-color="#C8960A" flood-opacity="0.35"/>
+    </filter>
+    <filter id="innerGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Drop shadow layer -->
+  <ellipse cx="268" cy="430" rx="130" ry="22" fill="#A87800" fill-opacity="0.25" filter="url(#dropShadow)" style="fill:rgb(168, 120, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- 3D coin body — side right -->
+  <path d="&#10;    M 348,148&#10;    L 388,178&#10;    L 388,362&#10;    L 348,332&#10;    Z&#10;  " fill="url(#sideFace)" style="stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- 3D coin body — bottom face -->
+  <path d="&#10;    M 108,332&#10;    L 148,362&#10;    L 388,362&#10;    L 348,332&#10;    Z&#10;  " fill="url(#bottomFace)" style="stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Main front face circle (coin) -->
+  <circle cx="228" cy="240" r="200" fill="url(#frontFace)" filter="url(#dropShadow)" style="stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Rim ring -->
+  <circle cx="228" cy="240" r="200" fill="none" stroke="#C8960A" stroke-width="10" style="fill:none;stroke:rgb(200, 150, 10);color:rgb(0, 0, 0);stroke-width:10px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <circle cx="228" cy="240" r="190" fill="none" stroke="#FFE87A" stroke-width="2" stroke-opacity="0.4" style="fill:none;stroke:rgb(255, 232, 122);color:rgb(0, 0, 0);stroke-width:2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <circle cx="228" cy="240" r="172" fill="none" stroke="#B98B00" stroke-width="1.5" stroke-opacity="0.5" style="fill:none;stroke:rgb(185, 139, 0);color:rgb(0, 0, 0);stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Shimmer overlay -->
+  <circle cx="228" cy="240" r="200" fill="url(#shimmer)" style="stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Highlight top-left -->
+  <ellipse cx="168" cy="155" rx="70" ry="30" fill="#ffffff" fill-opacity="0.14" transform="rotate(-30 168 155)" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- ৳ symbol — main stroke (thick base) -->
+  <!-- Vertical stem -->
+  <line x1="228" y1="110" x2="228" y2="370" stroke="#7B4D00" stroke-width="52" stroke-linecap="round" style="fill:rgb(0, 0, 0);stroke:rgb(123, 77, 0);color:rgb(0, 0, 0);stroke-width:52px;stroke-linecap:round;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <line x1="228" y1="110" x2="228" y2="370" stroke="#5a3800" stroke-width="52" stroke-linecap="round" opacity="0.4" style="fill:rgb(0, 0, 0);stroke:rgb(90, 56, 0);color:rgb(0, 0, 0);stroke-width:52px;stroke-linecap:round;stroke-linejoin:miter;opacity:0.4;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- ৳ top arc -->
+  <path d="M 152,178 Q 152,110 228,110 Q 304,110 304,178" fill="none" stroke="#7B4D00" stroke-width="48" stroke-linecap="round" style="fill:none;stroke:rgb(123, 77, 0);color:rgb(0, 0, 0);stroke-width:48px;stroke-linecap:round;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- ৳ horizontal lines (2 cuts across) -->
+  <line x1="136" y1="210" x2="320" y2="210" stroke="#7B4D00" stroke-width="36" stroke-linecap="round" style="fill:rgb(0, 0, 0);stroke:rgb(123, 77, 0);color:rgb(0, 0, 0);stroke-width:36px;stroke-linecap:round;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <line x1="136" y1="268" x2="320" y2="268" stroke="#7B4D00" stroke-width="36" stroke-linecap="round" style="fill:rgb(0, 0, 0);stroke:rgb(123, 77, 0);color:rgb(0, 0, 0);stroke-width:36px;stroke-linecap:round;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- ৳ symbol — bright golden layer on top -->
+  <line x1="228" y1="112" x2="228" y2="368" stroke="#FFE066" stroke-width="32" stroke-linecap="round" style="fill:rgb(0, 0, 0);stroke:rgb(255, 224, 102);color:rgb(0, 0, 0);stroke-width:32px;stroke-linecap:round;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <path d="M 156,180 Q 156,116 228,116 Q 300,116 300,180" fill="none" stroke="#FFE066" stroke-width="32" stroke-linecap="round" style="fill:none;stroke:rgb(255, 224, 102);color:rgb(0, 0, 0);stroke-width:32px;stroke-linecap:round;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <line x1="144" y1="212" x2="312" y2="212" stroke="#FFE066" stroke-width="22" stroke-linecap="round" style="fill:rgb(0, 0, 0);stroke:rgb(255, 224, 102);color:rgb(0, 0, 0);stroke-width:22px;stroke-linecap:round;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <line x1="144" y1="268" x2="312" y2="268" stroke="#FFE066" stroke-width="22" stroke-linecap="round" style="fill:rgb(0, 0, 0);stroke:rgb(255, 224, 102);color:rgb(0, 0, 0);stroke-width:22px;stroke-linecap:round;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- ৳ highlight (bright shine on edges) -->
+  <line x1="228" y1="112" x2="228" y2="200" stroke="#FFF5B0" stroke-width="10" stroke-linecap="round" opacity="0.7" style="fill:rgb(0, 0, 0);stroke:rgb(255, 245, 176);color:rgb(0, 0, 0);stroke-width:10px;stroke-linecap:round;stroke-linejoin:miter;opacity:0.7;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <path d="M 168,168 Q 168,126 228,122" fill="none" stroke="#FFF5B0" stroke-width="10" stroke-linecap="round" opacity="0.6" style="fill:none;stroke:rgb(255, 245, 176);color:rgb(0, 0, 0);stroke-width:10px;stroke-linecap:round;stroke-linejoin:miter;opacity:0.6;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Rim edge highlight -->
+  <circle cx="228" cy="240" r="200" fill="none" stroke="url(#edgeShine)" stroke-width="6" style="fill:none;color:rgb(0, 0, 0);stroke-width:6px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+</svg>
